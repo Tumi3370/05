@@ -22,7 +22,7 @@ for(i in 1:length(solutions))
 ###2x + 3y = 8
 ###4x - y = 2
 A<-matrix(c(2, 4, 3, -1), nrow = 2, ncol = 2) ###系数矩阵
-b<-c(8, 2) ###
+b<-c(8, 2) ####常数向量
 solution<-solve(A, b)
 cat("方程组的解：\n")
 cat("x =", solution[1], "\n")
